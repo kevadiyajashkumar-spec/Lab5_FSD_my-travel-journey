@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.app {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+/* Header */
+.header {
+  background: linear-gradient(90deg, #F55A5A 0%, #F55A5A 100%);
+  padding: 17px 24px;
+  box-shadow: 0px 2.98256px 7.4564px rgba(0, 0, 0, 0.1);
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+
+.globe-icon {
+  width: 24px;
+  height: 24px;
+  background-color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+
+.header h1 {
+  color: white;
+  font-size: 14.46px;
+  font-weight: 500;
+  letter-spacing: -0.075em;
+}
+
+/* Main Content */
+.main-content {
+  max-width: 550px;
+  margin: 0 auto;
+  padding: 43px 40px;
+}
+
+/* Card */
+.card {
+  background-color: white;
+  border-radius: 5px;
+  padding: 0;
+  display: flex;
+  gap: 19px;
+  margin-bottom: 30px;
+}
+.card:hover {
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.card-image {
+  flex-shrink: 0;
+}
+
+.card-image img {
+  width: 125px;
+  height: 168px;
+  object-fit: cover;
+  border-radius: 5px;
+  display: block;
+}
+
+.card-content {
+  flex: 1;
+  padding: 10px 0;
+}
+
+/* Location Bar */
+.location-bar {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 7px;
+}
+
+.pin-icon {
+  color: #F55A5A;
+  font-size: 9px;
+  line-height: 1;
+}
+
+.country {
+  font-size: 10.24px;
+  font-weight: 400;
+  color: #2B283A;
+  letter-spacing: 0.17em;
+}
+
+.maps-link {
+  font-size: 10.24px;
+  color: #918E9B;
+  text-decoration: underline;
+  margin-left: 8px;
+}
+
+.maps-link:hover {
+  color: #2B283A;
+}
+
+/* Card Title */
+.card-title {
+  font-size: 25px;
+  font-weight: 700;
+  color: #2B283A;
+  margin-bottom: 18px;
+  line-height: 30px;
+}
+
+/* Card Date */
+.card-date {
+  font-size: 10.24px;
+  font-weight: 700;
+  color: #2B283A;
+  margin-bottom: 10px;
+}
+
+/* Card Description */
+.card-description {
+  font-size: 10.24px;
+  color: #2B283A;
+  line-height: 150%;
+  font-weight: 400;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .card {
+    flex-direction: column;
+    padding: 20px;
+    gap: 15px;
+  }
+
+  .card-image img {
+    width: 100%;
+    height: 200px;
+  }
+
+  .main-content {
+    padding: 24px 16px;
+  }
+}
